@@ -56,25 +56,25 @@ export const SERVICES = [
 export const WHY_ITEMS = [
   {
     icon: "⚡",
-    color: "orange",
+    color: "orange" as const,
     title: "Same-Day Service",
     desc: "Most repairs completed same day. Our dispatch team connects you with the nearest available technician within the hour.",
   },
   {
     icon: "🛡",
-    color: "blue",
+    color: "blue" as const,
     title: "Parts & Labor Warranty",
     desc: "All repairs backed by a 1-year parts and labor warranty. New installations include full manufacturer warranty support.",
   },
   {
     icon: "💰",
-    color: "orange",
+    color: "orange" as const,
     title: "Upfront Pricing",
     desc: "We provide a detailed quote before any work begins. No surprise fees, no hidden charges — just honest, fair pricing.",
   },
   {
     icon: "🏅",
-    color: "blue",
+    color: "blue" as const,
     title: "NATE-Certified Team",
     desc: "Every technician passes rigorous industry certification. Continuous training keeps our team at the cutting edge.",
   },

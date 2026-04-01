@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 export default function ScrollRevealInit() {
   useEffect(() => {
-    const reveals = document.querySelectorAll(".reveal");
+    const reveals = document.querySelectorAll<HTMLElement>(".reveal");
 
     const observer = new IntersectionObserver(
       (entries) => {

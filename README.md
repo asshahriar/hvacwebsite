@@ -1,37 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ArcticFlow HVAC — Next.js 14 Website
 
-## Getting Started
+A full homepage for a premium HVAC services company built with **Next.js 14 App Router**, **TypeScript**, and **Tailwind CSS**.
 
-First, run the development server:
+## 🚀 Quick Start
 
 ```bash
+# 1. Install dependencies
+npm install
+
+# 2. Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# 3. Open in browser
+http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🏗 Project Structure
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+arcticflow/
+├── app/
+│   ├── globals.css          # Global styles + animation keyframes
+│   ├── layout.tsx           # Root layout with metadata & fonts
+│   └── page.tsx             # Main page (assembles all sections)
+├── components/
+│   ├── Navbar.tsx           # Sticky nav with scroll effect + mobile menu
+│   ├── Footer.tsx           # Dark footer with columns
+│   ├── sections/
+│   │   ├── Hero.tsx         # Full-bleed hero with animated headline
+│   │   ├── TrustBar.tsx     # Horizontal trust signals strip
+│   │   ├── About.tsx        # Split layout with image + checklist
+│   │   ├── Services.tsx     # 3×2 card grid with hover zoom
+│   │   ├── WhyChooseUs.tsx  # 4 feature cards with hover lift
+│   │   ├── Process.tsx      # 3-step process with connector line
+│   │   ├── Gallery.tsx      # 3-column photo grid
+│   │   ├── Testimonials.tsx # 3 review cards
+│   │   └── CtaSection.tsx   # Orange gradient CTA banner
+│   └── ui/
+│       ├── ScrollRevealInit.tsx  # IntersectionObserver reveal hook
+│       └── StickyMobileCta.tsx  # Mobile bottom sticky bar
+├── lib/
+│   └── data.ts              # All content data (services, testimonials, etc.)
+├── next.config.mjs
+├── tailwind.config.ts
+├── tsconfig.json
+└── postcss.config.mjs
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ✨ Features
 
-## Learn More
+- **Next.js 14 App Router** with TypeScript
+- **Tailwind CSS** with custom color tokens and animations
+- **Scroll-triggered reveal animations** via IntersectionObserver
+- **Sticky nav** that becomes opaque + blurred on scroll
+- **Mobile-responsive** — fully stacked layout on small screens
+- **Sticky "Call Now" bar** on mobile
+- **next/image** for optimized, lazy-loaded images
+- **Service card hover effects** — image zoom + overlay darkening + text reveal
+- **Hero Ken Burns zoom** animation on background image
+- All content centralized in `lib/data.ts` for easy editing
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Color System
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Token | Hex |
+|---|---|
+| Navy (dark sections) | `#0F172A` |
+| Light (light sections) | `#F8FAFC` |
+| Orange (CTA) | `#F97316` |
+| Blue (highlights) | `#3B82F6` |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📝 Customization
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# hvacwebsite
+- **Content**: Edit `lib/data.ts` to update services, testimonials, gallery images, etc.
+- **Colors**: Modify `tailwind.config.ts` brand color tokens
+- **Images**: Replace Unsplash URLs with your own in `lib/data.ts`
+- **Phone number**: Search and replace `+18005551234` / `(800) 555-1234`
+- **Fonts**: Swap `Barlow Condensed` + `DM Sans` in `app/globals.css` and `app/layout.tsx`

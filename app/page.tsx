@@ -13,23 +13,23 @@ import StickyMobileCta from "@/components/ui/StickyMobileCta";
 import ScrollRevealInit from "@/components/ui/ScrollRevealInit";
 
 export default function Home() {
-	return (
-		<>
-			<ScrollRevealInit />
-			<Navbar />
-			<main>
-				<Hero />
-				<TrustBar />
-				<About />
-				<Services />
-				<WhyChooseUs />
-				<Process />
-				<Gallery />
-				<Testimonials />
-				<CtaSection />
-			</main>
-			<Footer />
-			<StickyMobileCta />
-		</>
-	);
+  return (
+    <>
+      <ScrollRevealInit />
+      <Navbar />
+      <main>
+        <Hero />
+        <TrustBar />
+        <About />
+        <Services />
+        <WhyChooseUs />
+        <Process />
+        <Gallery />
+        <Testimonials />
+        <CtaSection />
+      </main>
+      <Footer />
+      <StickyMobileCta />
+    </>
+  );
 }

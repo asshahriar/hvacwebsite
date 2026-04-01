@@ -1,6 +1,6 @@
 import { TESTIMONIALS } from "@/lib/data";
 
-const avatarColors = {
+const avatarColors: Record<string, string> = {
   blue: "linear-gradient(135deg, #3B82F6, #1D4ED8)",
   orange: "linear-gradient(135deg, #F97316, #EA580C)",
   green: "linear-gradient(135deg, #10B981, #059669)",
