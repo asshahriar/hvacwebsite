@@ -6,13 +6,10 @@ export default function Process() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center max-w-xl mx-auto reveal">
-          <div className="text-[#FB923C] text-xs font-bold tracking-[0.12em] uppercase mb-3">
+          <div className="text-[#FB923C] text-xs font-semibold tracking-[0.12em] uppercase mb-3">
             How It Works
           </div>
-          <h2
-            className="text-[clamp(2.2rem,4vw,3.2rem)] font-black leading-[1.1] text-white mb-4"
-            style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-          >
+          <h2 className="text-[clamp(2.2rem,4vw,3.2rem)] font-semibold leading-[1.1] text-white mb-4">
             Service in 3 Simple Steps
           </h2>
           <p className="text-white/55 text-[1.05rem] leading-relaxed">
@@ -39,16 +36,14 @@ export default function Process() {
             >
               {/* Number circle */}
               <div
-                className="w-[72px] h-[72px] rounded-full border-2 border-[rgba(249,115,22,0.3)] bg-[#0F172A] flex items-center justify-center mx-auto mb-6 relative z-10 text-[#F97316] text-3xl font-black"
+                className="w-[72px] h-[72px] rounded-full border-2 border-[rgba(249,115,22,0.3)] bg-[#0F172A] flex items-center justify-center mx-auto mb-6 relative z-10 text-[#F97316] text-3xl font-semibold"
                 style={{
-                  fontFamily: "Barlow Condensed, sans-serif",
                   background: "rgba(249,115,22,0.1)",
                   backgroundColor: "#0F172A",
                 }}
               >
                 <span
                   style={{
-                    fontFamily: "Barlow Condensed, sans-serif",
                     background: "linear-gradient(135deg,#F97316,#FB923C)",
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
@@ -58,10 +53,7 @@ export default function Process() {
                 </span>
               </div>
 
-              <h3
-                className="text-[1.5rem] font-black text-white mb-2.5"
-                style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-              >
+              <h3 className="text-[1.5rem] font-semibold text-white mb-2.5">
                 {step.title}
               </h3>
               <p className="text-white/55 text-[0.9rem] leading-[1.65]">

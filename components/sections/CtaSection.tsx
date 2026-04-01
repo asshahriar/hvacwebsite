@@ -19,13 +19,10 @@ export default function CtaSection() {
       />
 
       <div className="relative max-w-2xl mx-auto reveal">
-        <div className="text-white/70 text-xs font-bold tracking-[0.12em] uppercase mb-3">
+        <div className="text-white/70 text-xs font-semibold tracking-[0.12em] uppercase mb-3">
           Limited Time Offer
         </div>
-        <h2
-          className="text-[clamp(2.4rem,5vw,3.8rem)] font-black leading-[1.05] text-white mb-5"
-          style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-        >
+        <h2 className="text-[clamp(2.4rem,5vw,3.8rem)] font-semibold leading-[1.05] text-white mb-5">
           Ready for Perfect Indoor Comfort?
         </h2>
         <p className="text-white/82 text-[1.1rem] leading-relaxed mb-10">
@@ -35,8 +32,7 @@ export default function CtaSection() {
         </p>
         <Link
           href="tel:+18005551234"
-          className="inline-flex items-center gap-2.5 bg-white text-[#EA580C] px-10 py-[18px] rounded-xl font-black text-xl shadow-[0_6px_24px_rgba(0,0,0,0.15)] hover:-translate-y-0.5 hover:scale-[1.03] hover:shadow-[0_12px_36px_rgba(0,0,0,0.2)] transition-all duration-200"
-          style={{ fontFamily: "Barlow Condensed, sans-serif" }}
+          className="inline-flex items-center gap-2.5 bg-white text-[#EA580C] px-10 py-[18px] rounded-xl font-semibold text-xl shadow-[0_6px_24px_rgba(0,0,0,0.15)] hover:-translate-y-0.5 hover:scale-[1.03] hover:shadow-[0_12px_36px_rgba(0,0,0,0.2)] transition-all duration-200"
         >
           📞 Call (800) 555-1234 — Free Quote
         </Link>

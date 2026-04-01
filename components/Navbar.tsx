@@ -26,13 +26,10 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto flex items-center justify-between h-[72px]">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2.5">
-          <div className="w-9 h-9 bg-[#F97316] rounded-lg flex items-center justify-center text-lg font-bold text-white">
+          <div className="w-9 h-9 bg-[#F97316] rounded-lg flex items-center justify-center text-lg font-semibold text-white">
             ❄
           </div>
-          <span
-            style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-            className="text-2xl font-black text-white tracking-wide"
-          >
+          <span className="text-2xl font-semibold text-white tracking-wide">
             ArcticFlow
           </span>
         </Link>
@@ -85,7 +82,7 @@ export default function Navbar() {
             ))}
             <Link
               href="tel:+18005551234"
-              className="mt-4 bg-[#F97316] text-white text-center py-3 rounded-lg font-bold text-base"
+              className="mt-4 bg-[#F97316] text-white text-center py-3 rounded-lg font-semibold text-base"
               onClick={() => setMobileOpen(false)}
             >
               📞 Call Now — Free Quote

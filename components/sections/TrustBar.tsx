@@ -21,10 +21,7 @@ export default function TrustBar() {
               <div className="text-[#64748B] text-xs font-semibold uppercase tracking-widest">
                 {item.label}
               </div>
-              <div
-                className="text-[#0F172A] text-xl font-black"
-                style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-              >
+              <div className="text-[#0F172A] text-xl font-semibold">
                 {item.value}
               </div>
             </div>

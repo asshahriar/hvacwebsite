@@ -18,10 +18,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.8fr_1fr_1fr_1fr] gap-12 mb-14">
           {/* Brand */}
           <div>
-            <h2
-              className="text-3xl font-black text-white mb-3"
-              style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-            >
+            <h2 className="text-3xl font-semibold text-white mb-3">
               Arctic<span className="text-[#F97316]">Flow</span> HVAC
             </h2>
             <p className="text-white/50 text-[0.88rem] leading-[1.7] max-w-[280px]">
@@ -35,7 +32,7 @@ export default function Footer() {
                 <a
                   key={s}
                   href="#"
-                  className="w-9 h-9 rounded-lg bg-white/7 border border-white/[0.08] text-white/60 flex items-center justify-center text-sm font-bold hover:bg-[#F97316] hover:text-white transition-all duration-200"
+                  className="w-9 h-9 rounded-lg bg-white/7 border border-white/[0.08] text-white/60 flex items-center justify-center text-sm font-semibold hover:bg-[#F97316] hover:text-white transition-all duration-200"
                 >
                   {s}
                 </a>
@@ -45,10 +42,7 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h4
-              className="text-xs font-bold tracking-[0.06em] uppercase text-white/40 mb-4"
-              style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-            >
+            <h4 className="text-xs font-semibold tracking-[0.06em] uppercase text-white/40 mb-4">
               Services
             </h4>
             <ul className="flex flex-col gap-2.5">
@@ -67,10 +61,7 @@ export default function Footer() {
 
           {/* Company */}
           <div>
-            <h4
-              className="text-xs font-bold tracking-[0.06em] uppercase text-white/40 mb-4"
-              style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-            >
+            <h4 className="text-xs font-semibold tracking-[0.06em] uppercase text-white/40 mb-4">
               Company
             </h4>
             <ul className="flex flex-col gap-2.5">
@@ -89,10 +80,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4
-              className="text-xs font-bold tracking-[0.06em] uppercase text-white/40 mb-4"
-              style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-            >
+            <h4 className="text-xs font-semibold tracking-[0.06em] uppercase text-white/40 mb-4">
               Contact
             </h4>
             <div className="flex flex-col gap-3">

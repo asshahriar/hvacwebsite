@@ -7,13 +7,10 @@ export default function Services() {
         {/* Header */}
         <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-14 gap-6">
           <div className="reveal">
-            <div className="text-[#FB923C] text-xs font-bold tracking-[0.12em] uppercase mb-3">
+            <div className="text-[#FB923C] text-xs font-semibold tracking-[0.12em] uppercase mb-3">
               Our Services
             </div>
-            <h2
-              className="text-[clamp(2.2rem,4vw,3.2rem)] font-black leading-[1.1] text-white"
-              style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-            >
+            <h2 className="text-[clamp(2.2rem,4vw,3.2rem)] font-semibold leading-[1.1] text-white">
               Everything HVAC,
               <br />
               Done Right.
@@ -52,13 +49,10 @@ export default function Services() {
 
               {/* Content */}
               <div className="absolute bottom-0 left-0 right-0 p-7">
-                <span className="inline-block bg-[#F97316] text-white text-[0.7rem] font-bold tracking-widest uppercase px-2.5 py-1 rounded mb-2.5">
+                <span className="inline-block bg-[#F97316] text-white text-[0.7rem] font-semibold tracking-widest uppercase px-2.5 py-1 rounded mb-2.5">
                   {service.tag}
                 </span>
-                <h3
-                  className="text-[1.6rem] font-black text-white leading-tight mb-2"
-                  style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-                >
+                <h3 className="text-[1.6rem] font-semibold text-white leading-tight mb-2">
                   {service.title}
                 </h3>
                 <p

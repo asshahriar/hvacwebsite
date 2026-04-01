@@ -12,17 +12,14 @@ export default function Testimonials() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center max-w-xl mx-auto mb-14 reveal">
-          <div className="text-[#F97316] text-xs font-bold tracking-[0.12em] uppercase mb-3">
+          <div className="text-[#F97316] text-xs font-semibold tracking-[0.12em] uppercase mb-3">
             Testimonials
           </div>
-          <h2
-            className="text-[clamp(2.2rem,4vw,3.2rem)] font-black leading-[1.1] text-[#0F172A] mb-4"
-            style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-          >
+          <h2 className="text-[clamp(2.2rem,4vw,3.2rem)] font-semibold leading-[1.1] text-[#0F172A] mb-4">
             What Our Customers Say
           </h2>
           <p className="text-[#475569] text-[1.05rem] leading-relaxed">
-            Real reviews from real homeowners who've experienced the ArcticFlow
+            Real reviews from real homeowners who&apos;ve experienced the ArcticFlow
             difference.
           </p>
         </div>
@@ -47,7 +44,7 @@ export default function Testimonials() {
               {/* Author */}
               <div className="flex items-center gap-3">
                 <div
-                  className="w-[42px] h-[42px] rounded-full flex items-center justify-center text-white font-bold text-[0.95rem] flex-shrink-0"
+                  className="w-[42px] h-[42px] rounded-full flex items-center justify-center text-white font-semibold text-[0.95rem] flex-shrink-0"
                   style={{ background: avatarColors[t.color] }}
                 >
                   {t.initials}

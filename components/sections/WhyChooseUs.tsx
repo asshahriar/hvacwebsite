@@ -6,17 +6,14 @@ export default function WhyChooseUs() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center max-w-xl mx-auto reveal">
-          <div className="text-[#F97316] text-xs font-bold tracking-[0.12em] uppercase mb-3">
+          <div className="text-[#F97316] text-xs font-semibold tracking-[0.12em] uppercase mb-3">
             Why ArcticFlow
           </div>
-          <h2
-            className="text-[clamp(2.2rem,4vw,3.2rem)] font-black leading-[1.1] text-[#0F172A] mb-4"
-            style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-          >
+          <h2 className="text-[clamp(2.2rem,4vw,3.2rem)] font-semibold leading-[1.1] text-[#0F172A] mb-4">
             The Difference You Can Feel
           </h2>
           <p className="text-[#475569] text-[1.05rem] leading-relaxed">
-            We don't just fix equipment — we build lasting relationships with
+            We don&apos;t just fix equipment — we build lasting relationships with
             our customers through trust, quality, and results.
           </p>
         </div>
@@ -37,10 +34,7 @@ export default function WhyChooseUs() {
               >
                 {item.icon}
               </div>
-              <h3
-                className="text-[1.35rem] font-black text-[#0F172A] mb-2.5"
-                style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-              >
+              <h3 className="text-[1.35rem] font-semibold text-[#0F172A] mb-2.5">
                 {item.title}
               </h3>
               <p className="text-[#475569] text-[0.9rem] leading-[1.65]">

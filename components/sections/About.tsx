@@ -27,10 +27,7 @@ export default function About() {
 
           {/* Floating stat card */}
           <div className="absolute -bottom-5 -right-5 sm:right-[-20px] bg-[#0F172A] text-white rounded-2xl px-6 py-5 shadow-[0_16px_40px_rgba(15,23,42,0.3)]">
-            <div
-              className="text-[#F97316] text-4xl font-black leading-none"
-              style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-            >
+            <div className="text-[#F97316] text-4xl font-semibold leading-none">
               23+
             </div>
             <div className="text-white/60 text-xs mt-1 leading-tight">
@@ -43,13 +40,10 @@ export default function About() {
 
         {/* Text column */}
         <div className="reveal delay-200">
-          <div className="text-[#F97316] text-xs font-bold tracking-[0.12em] uppercase mb-3">
+          <div className="text-[#F97316] text-xs font-semibold tracking-[0.12em] uppercase mb-3">
             About ArcticFlow
           </div>
-          <h2
-            className="text-[clamp(2.2rem,4vw,3.2rem)] font-black leading-[1.1] text-[#0F172A] mb-4"
-            style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-          >
+          <h2 className="text-[clamp(2.2rem,4vw,3.2rem)] font-semibold leading-[1.1] text-[#0F172A] mb-4">
             Your Comfort Is Our Craft
           </h2>
           <p className="text-[#475569] text-[1.05rem] leading-relaxed max-w-[520px]">
@@ -63,7 +57,7 @@ export default function About() {
           <ul className="mt-7 flex flex-col gap-3.5">
             {checkItems.map((item, i) => (
               <li key={i} className="flex items-start gap-3 text-[#475569] text-[0.95rem]">
-                <span className="flex-shrink-0 w-[22px] h-[22px] rounded-md bg-[#DBEAFE] text-[#3B82F6] flex items-center justify-center text-xs mt-0.5 font-bold">
+                <span className="flex-shrink-0 w-[22px] h-[22px] rounded-md bg-[#DBEAFE] text-[#3B82F6] flex items-center justify-center text-xs mt-0.5 font-semibold">
                   ✓
                 </span>
                 {item}
@@ -74,8 +68,7 @@ export default function About() {
           <div className="mt-8">
             <Link
               href="#cta"
-              className="inline-flex items-center gap-2 bg-[#F97316] text-white px-8 py-4 rounded-xl font-bold text-lg shadow-[0_4px_20px_rgba(249,115,22,0.4)] hover:bg-[#EA580C] hover:-translate-y-0.5 transition-all duration-200"
-              style={{ fontFamily: "Barlow Condensed, sans-serif" }}
+              className="inline-flex items-center gap-2 bg-[#F97316] text-white px-8 py-4 rounded-xl font-semibold text-lg shadow-[0_4px_20px_rgba(249,115,22,0.4)] hover:bg-[#EA580C] hover:-translate-y-0.5 transition-all duration-200"
             >
               Get a Free Quote →
             </Link>

@@ -34,26 +34,23 @@ export default function Hero() {
       />
 
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto w-full px-[5%] py-[100px]">
+      <div className="relative z-10 max-w-7xl mx-auto w-full py-[100px]">
         {/* Badge */}
-        <div className="animate-badge inline-flex items-center gap-2 bg-[rgba(249,115,22,0.15)] border border-[rgba(249,115,22,0.4)] text-[#FED7AA] rounded-full px-3.5 py-1.5 text-xs font-bold tracking-widest uppercase mb-6">
+        <div className="animate-badge inline-flex items-center gap-2 text-[#FED7AA] rounded-full py-1.5 text-xs font-semibold tracking-widest uppercase mb-6">
           ⚡ Licensed & Certified — Serving Since 2001
         </div>
 
         {/* Headline */}
-        <h1
-          className="animate-title text-[clamp(3rem,7vw,6rem)] font-black leading-none text-white mb-5 max-w-3xl"
-          style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-        >
+        <h1 className="animate-title text-[clamp(3rem,7vw,6rem)] font-semibold leading-none text-white mb-5 max-w-5xl">
           Stay <span className="text-[#F97316]">Cool</span> All Summer.
           <br />
           Stay <span className="text-[#F97316]">Warm</span> All Winter.
         </h1>
 
         {/* Sub */}
-        <p className="animate-sub text-lg text-white/72 leading-relaxed max-w-xl mb-9">
+        <p className="animate-sub text-lg text-white/50 leading-relaxed max-w-xl mb-9">
           Expert HVAC installation, repair, and maintenance for homes and
-          businesses. Available 24/7 for emergencies — we're there when you
+          businesses. Available 24/7 for emergencies — we&apos;re there when you
           need us most.
         </p>
 
@@ -61,15 +58,13 @@ export default function Hero() {
         <div className="animate-actions flex flex-wrap items-center gap-4 mb-14">
           <Link
             href="tel:+18005551234"
-            className="inline-flex items-center gap-2 bg-[#F97316] text-white px-8 py-4 rounded-xl font-bold text-lg shadow-[0_4px_20px_rgba(249,115,22,0.4)] hover:bg-[#EA580C] hover:-translate-y-0.5 hover:shadow-[0_8px_28px_rgba(249,115,22,0.5)] transition-all duration-200"
-            style={{ fontFamily: "Barlow Condensed, sans-serif" }}
+            className="inline-flex items-center gap-2 bg-[#F97316] text-white px-8 py-4 rounded-xl font-semibold text-lg shadow-[0_4px_20px_rgba(249,115,22,0.4)] hover:bg-[#EA580C] hover:-translate-y-0.5 hover:shadow-[0_8px_28px_rgba(249,115,22,0.5)] transition-all duration-200"
           >
             📞 Call Now — 24/7 Service
           </Link>
           <Link
             href="#services"
-            className="inline-flex items-center gap-2 bg-transparent text-white border border-white/35 px-7 py-4 rounded-xl font-bold text-lg hover:border-white hover:bg-white/8 hover:-translate-y-0.5 transition-all duration-200"
-            style={{ fontFamily: "Barlow Condensed, sans-serif" }}
+            className="inline-flex items-center gap-2 bg-transparent text-white border border-white/35 px-7 py-4 rounded-xl font-semibold text-lg hover:border-white hover:bg-white/8 hover:-translate-y-0.5 transition-all duration-200"
           >
             🔍 View Services →
           </Link>
@@ -85,7 +80,7 @@ export default function Hero() {
           </div>
           <div className="w-px h-9 bg-white/15" />
           <div>
-            <div className="text-white font-bold text-base leading-tight">
+            <div className="text-white font-semibold text-base leading-tight">
               Google Guaranteed
             </div>
             <div className="text-white/65 text-xs mt-0.5">Top Rated Local Business</div>

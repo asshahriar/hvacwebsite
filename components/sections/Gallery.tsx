@@ -7,13 +7,10 @@ export default function Gallery() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="reveal mb-12">
-          <div className="text-[#F97316] text-xs font-bold tracking-[0.12em] uppercase mb-3">
+          <div className="text-[#F97316] text-xs font-semibold tracking-[0.12em] uppercase mb-3">
             Our Work
           </div>
-          <h2
-            className="text-[clamp(2.2rem,4vw,3.2rem)] font-black leading-[1.1] text-[#0F172A]"
-            style={{ fontFamily: "Barlow Condensed, sans-serif" }}
-          >
+          <h2 className="text-[clamp(2.2rem,4vw,3.2rem)] font-semibold leading-[1.1] text-[#0F172A]">
             Quality You Can See
           </h2>
         </div>

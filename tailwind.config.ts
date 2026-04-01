@@ -9,8 +9,9 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        condensed: ["var(--font-barlow-condensed)", "sans-serif"],
-        body: ["var(--font-dm-sans)", "sans-serif"],
+        sans: ["var(--font-mona-sans)", "sans-serif"],
+        condensed: ["var(--font-mona-sans)", "sans-serif"],
+        body: ["var(--font-mona-sans)", "sans-serif"],
       },
       colors: {
         navy: {
